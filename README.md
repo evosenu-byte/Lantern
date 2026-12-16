@@ -11,8 +11,10 @@ server.
 
 ## Public website
 
-This repository is published with GitHub Pages. Once Pages finishes its first
-deployment, the site is available at:
+The repository includes a GitHub Actions workflow for deploying the site. A
+repository administrator must enable GitHub Pages once in **Settings → Pages**
+and select **GitHub Actions** as the build source. After the first successful
+deployment, the site will be available at:
 
 https://evosenu-byte.github.io/Lantern/
 
